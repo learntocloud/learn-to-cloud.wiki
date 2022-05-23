@@ -1,16 +1,14 @@
-# LTC devcontainer
-
 Learn to Cloud has support for [devcontainers](https://code.visualstudio.com/docs/remote/containers), thank you [Kevin](https://mobile.twitter.com/TechnicalPanda). 
 
 devcontainers allow developers to work on any project without having to set up or configure your machines first. I highly recommend you [read this article](https://code.visualstudio.com/blogs/2022/03/08/the-tutorial-problem) to get a better idea on what problem DevContainers solve. 
 
-## Make sure you have this installed on your machine
+**Make sure you have this installed on your machine:**
 
 - [Visual Studio Code](https://code.visualstudio.com/download)
 - [Remote Containers Extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 - [Docker](https://www.docker.com/products/docker-desktop/)
 
-## How to use
+**How to use:**
 
 1. Open the project in visual studio code and you'll be prompted to Launch the devcontainer
 2. Initial launch might take a few minutes as it needs to install requirements locally.
