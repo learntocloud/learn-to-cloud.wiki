@@ -1,4 +1,4 @@
-For the language support, you will have to create a different director, I would suggest it under the root.
+For the language support, you will have to create a different directory, I would suggest it under the root.
 ```.
 └── learntocloud
     ├── README.md
